@@ -62,7 +62,16 @@
   />
 </p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hasoftware&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true&custom_title=hasoftware's%20Activity%20Graph" />
+<div align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="80%" />
+</div>
+
+### &nbsp; Gitranks
+[![hasoftware on GitRanks: profile](https://gitranks.com/badge/user/hasoftware/profile-card.svg)](https://gitranks.com/profile/hasoftware)
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="80%" />
+</div>
 
 ### &nbsp;Tech Stack
 ![Swift](https://img.shields.io/badge/-Swift-05122A?style=flat&logo=swift&logoColor=F05138)&nbsp;
